@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "smartarmorswitcher",
+  "version": "${version}",
+  "name": "Smart Armor Switcher",
+  "description": "Context-aware armor switching. Early build: settings and commands only.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.sms.client.SmartArmorSwitcherClient"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

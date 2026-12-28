@@ -1,3 +1,3 @@
 # sms
 
-[[DEVLOG.md]]
+[DEVLOG.md](DEVLOG.md)
